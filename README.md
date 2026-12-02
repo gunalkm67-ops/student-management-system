@@ -29,7 +29,7 @@ Create a free PostgreSQL database on Neon or Supabase, then run `database/schema
 cd backend
 python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env     # then fill in DATABASE_URL and ADMIN_KEY
+cp .env.example student.env     # then fill in DATABASE_URL and ADMIN_KEY
 uvicorn main:app --reload --port 8000
 ```
 Interactive API docs: http://localhost:8000/docs
@@ -94,6 +94,6 @@ Note: Render's free tier sleeps after inactivity, so the first request may take 
 
 ## Submission Links
 
-- GitHub repo: _add link_
-- Live app: _add link_
-- Backend API: _add link_
+GitHub repo: https://github.com/gunalkm67-ops/student-management-system
+Live app: https://student-management-system-nu-swart.vercel.app
+Backend API: https://student-management-system-uuao.onrender.com
